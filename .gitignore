@@ -1,0 +1,31 @@
+# ---- CCS / C2000 编译产物 ----
+Debug/
+Release/
+build/
+*.obj
+*.o
+*.out
+*.map
+*.d
+*.pp
+*.exe
+*.obj.xml
+*.linkInfo.xml
+ccsObjs.opt
+objects.mk
+sources.mk
+subdir_rules.mk
+subdir_vars.mk
+makefile
+*.log
+
+# ---- CCS 工作区/本地配置 ----
+.metadata/
+.cdtproject
+*.bak
+*~
+
+# ---- MATLAB 运行输出 ----
+matlab/results/
+*.asv
+*.slxc

@@ -1,0 +1,87 @@
+{
+  "C_tests": "Four full songs exact sample counts; transport, pause, restart, key wrap, mode toggle passed.",
+  "FIR": "All four actual C output files match independent 129-tap convolution bit for bit (excluding unavailable final input tail).",
+  "first_note_Hz": 523.3154296875,
+  "expected_first_note_Hz": 523.251,
+  "measured_gain_db_at_100_1000_6000_Hz": [
+    [
+      -1.7357894397959187e-14,
+      -2.0250876797619053e-14,
+      4.628771839455766e-14
+    ],
+    [
+      -1.808637712819304,
+      3.8970713396331043,
+      1.0049628175967382
+    ],
+    [
+      5.863708458348195,
+      -3.5588189585793675,
+      5.002482109215918
+    ],
+    [
+      2.9589994966007755,
+      1.0505298012336237,
+      -4.000364293791017
+    ]
+  ],
+  "source_totals": [
+    {
+      "tag": "dahai",
+      "title": "大海啊，故乡",
+      "source": "C:\\Users\\Rose\\WPSDrive\\1521470148\\WPS云盘\\！大四上课程\\DSP课程设计\\综合设计\\1144_corrected1\\1144_corrected1\\score_transcriptions\\dahai_notes.csv",
+      "sha256": "ab317a00fec99f9f8df749c0d3fa5e4ea6a40094fe1ef954e70cce3648c19b01",
+      "events": 148,
+      "beats": 135.0,
+      "bpm": 80,
+      "key": "F",
+      "samples": 4860000,
+      "seconds": 101.25,
+      "ticks": 12960,
+      "ties": 3
+    },
+    {
+      "tag": "qianqian",
+      "title": "千千阙歌",
+      "source": "C:\\Users\\Rose\\WPSDrive\\1521470148\\WPS云盘\\！大四上课程\\DSP课程设计\\综合设计\\1144_corrected1\\1144_corrected1\\score_transcriptions\\qianqian_notes.csv",
+      "sha256": "942345cd90f5a22a05b3168f0848c5cc074e24923948b5ff867c5698a78f5d2d",
+      "events": 185,
+      "beats": 97.0,
+      "bpm": 76,
+      "key": "E",
+      "samples": 3675789,
+      "seconds": 76.57894736842105,
+      "ticks": 9312,
+      "ties": 15
+    },
+    {
+      "tag": "qingzang",
+      "title": "青藏高原",
+      "source": "C:\\Users\\Rose\\WPSDrive\\1521470148\\WPS云盘\\！大四上课程\\DSP课程设计\\综合设计\\1144_corrected1\\1144_corrected1\\score_transcriptions\\qingzang_notes.csv",
+      "sha256": "77e80a4db0a95ada64b401ae4bd5b65539a5e095eb0ca0234256381d9dc36afe",
+      "events": 177,
+      "beats": 128.0,
+      "bpm": 72,
+      "key": "E",
+      "samples": 5120000,
+      "seconds": 106.66666666666667,
+      "ticks": 12288,
+      "ties": 6
+    },
+    {
+      "tag": "tongzhuo",
+      "title": "同桌的你",
+      "source": "C:\\Users\\Rose\\WPSDrive\\1521470148\\WPS云盘\\！大四上课程\\DSP课程设计\\综合设计\\1144_corrected1\\1144_corrected1\\score_transcriptions\\tongzhuo_notes.csv",
+      "sha256": "1c25954db90605038ea6fc5f3688944f30f1f6ea9f96003f3d9ac18f447e2b7c",
+      "events": 121,
+      "beats": 189.0,
+      "bpm": 74,
+      "key": "D",
+      "samples": 7355676,
+      "seconds": 153.24324324324326,
+      "ticks": 18144,
+      "ties": 10
+    }
+  ],
+  "hardware_tested": false
+}

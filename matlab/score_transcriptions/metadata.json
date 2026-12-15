@@ -1,0 +1,30 @@
+{
+  "dahai": {
+    "title": "大海啊，故乡",
+    "key": "F",
+    "bpm": 80,
+    "meter": "3/4; coda 4-beat interpretation",
+    "scope": "单页上声部含前奏；不串接下声部；终止和弦只取最高声部5"
+  },
+  "qianqian": {
+    "title": "千千阙歌",
+    "key": "E",
+    "bpm": 76,
+    "meter": "4/4 + 1-beat pickup",
+    "scope": "含C05-C08补充段；旋律演奏一次；补充内容尚未由所附单页简谱核验；原调E，默认76 BPM。"
+  },
+  "qingzang": {
+    "title": "青藏高原",
+    "key": "E",
+    "bpm": 72,
+    "meter": "mixed 4/4, 2/4, 3/4",
+    "scope": "单页旋律，只唱一遍（A01至R02不重复）；速度自定"
+  },
+  "tongzhuo": {
+    "title": "同桌的你",
+    "key": "D",
+    "bpm": 74,
+    "meter": "3/4",
+    "scope": "上行歌词演奏一遍并保留前奏；含C09-C16补充结尾，该结尾尚未由所附图片核验；保留当前时值与延音处理。"
+  }
+}

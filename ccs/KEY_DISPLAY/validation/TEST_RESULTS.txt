@@ -1,0 +1,5 @@
+TI C2000 16.9.6: compile + link passed, no linker warnings after explicit ramfuncs allocation.
+Actual shared C audio core executed on Windows using LCC: all 49 pitches, headroom, idle, release checked.
+PCM 48000Hz / 96000 samples, scheduled note changes checked.
+FFT measured C4/G4/E5 within 0.05Hz. Silent intervals exactly zero after release.
+No board connection, no hardware noise or timing measurement performed.
